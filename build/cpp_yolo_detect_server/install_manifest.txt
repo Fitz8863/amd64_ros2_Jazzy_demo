@@ -1,0 +1,16 @@
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/lib/cpp_yolo_detect_server/yolo_detect_server
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/ament_index/resource_index/package_run_dependencies/cpp_yolo_detect_server
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/ament_index/resource_index/parent_prefix_path/cpp_yolo_detect_server
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/environment/ament_prefix_path.sh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/environment/ament_prefix_path.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/environment/path.sh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/environment/path.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/local_setup.bash
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/local_setup.sh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/local_setup.zsh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/local_setup.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/package.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/ament_index/resource_index/packages/cpp_yolo_detect_server
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/cmake/cpp_yolo_detect_serverConfig.cmake
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/cmake/cpp_yolo_detect_serverConfig-version.cmake
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_server/share/cpp_yolo_detect_server/package.xml

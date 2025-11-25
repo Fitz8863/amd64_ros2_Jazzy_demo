@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interface_detect/msg/BoundingBox.msg
+// generated code does not contain a copyright notice
+
+
+module interface_detect {
+  module msg {
+    struct BoundingBox {
+      float top;
+
+      float right;
+
+      float left;
+
+      float bottom;
+
+      float score;
+
+      int32 class_id;
+
+      string class_names;
+    };
+  };
+};

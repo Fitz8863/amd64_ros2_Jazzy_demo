@@ -1,0 +1,10 @@
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/uninstall.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/cpp_yolo_detect_server_uninstall.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/yolo_detect_server.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/test.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/edit_cache.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/rebuild_cache.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/list_install_components.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/install.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/install/local.dir
+/home/fitz/ros2/service_ws/build/cpp_yolo_detect_server/CMakeFiles/install/strip.dir

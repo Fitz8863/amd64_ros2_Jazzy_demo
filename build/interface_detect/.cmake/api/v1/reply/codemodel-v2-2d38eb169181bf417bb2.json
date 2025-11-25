@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-35c040a89abe87cea96c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "interface_detect__py",
+					"jsonFile" : "directory-interface_detect__py-867be0ce41e9a09a7a3e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/fitz/ros2/service_ws/build/interface_detect/interface_detect__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "interface_detect",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_interface_detect_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_interface_detect_egg-50478e9c1bc7fa2a1004.json",
+					"name" : "ament_cmake_python_build_interface_detect_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_interface_detect::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_interface_detect-7f63174710c17ab57db9.json",
+					"name" : "ament_cmake_python_copy_interface_detect",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect-2ab16ea1d8e583e24481.json",
+					"name" : "interface_detect",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__cpp-8c131da3c6fcf5d609bc.json",
+					"name" : "interface_detect__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "interface_detect__py::@2bfabe58496ffe8459d1",
+					"jsonFile" : "target-interface_detect__py-9f9fd32a0926208671a7.json",
+					"name" : "interface_detect__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_generator_c-a84b0990a9527e7b04a8.json",
+					"name" : "interface_detect__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_generator_py-c2b45abfebe0f98506b8.json",
+					"name" : "interface_detect__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_generator_type_description-bbdb9470a91f3a169308.json",
+					"name" : "interface_detect__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_typesupport_c-5c35dc6aa5ab6cac406b.json",
+					"name" : "interface_detect__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_typesupport_cpp-56bc171423707f954a21.json",
+					"name" : "interface_detect__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_typesupport_fastrtps_c-ba3e55c4d996708651c4.json",
+					"name" : "interface_detect__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_typesupport_fastrtps_cpp-089324c240d7444c8090.json",
+					"name" : "interface_detect__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_typesupport_introspection_c-7105c17a20854db2b25d.json",
+					"name" : "interface_detect__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect__rosidl_typesupport_introspection_cpp-fa5948338e7911bb3f2e.json",
+					"name" : "interface_detect__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect_s__rosidl_typesupport_c-036ca1d0136fb38e0a29.json",
+					"name" : "interface_detect_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect_s__rosidl_typesupport_fastrtps_c-24ee0a854c4e1de42a62.json",
+					"name" : "interface_detect_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect_s__rosidl_typesupport_introspection_c-6fadc7cfefe3a7eb9410.json",
+					"name" : "interface_detect_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_detect_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_detect_uninstall-3f687190c9d30bad49b8.json",
+					"name" : "interface_detect_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-3942027e16ad0f13e3a5.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/fitz/ros2/service_ws/build/interface_detect",
+		"source" : "/home/fitz/ros2/service_ws/src/interface_detect"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

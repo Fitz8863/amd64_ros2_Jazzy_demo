@@ -1,0 +1,15 @@
+{
+  "package_name": "interface_detect",
+  "output_dir": "/home/fitz/ros2/service_ws/build/interface_detect/rosidl_generator_type_description/interface_detect",
+  "idl_tuples": [
+    "/home/fitz/ros2/service_ws/build/interface_detect/rosidl_adapter/interface_detect:msg/BoundingBox.idl",
+    "/home/fitz/ros2/service_ws/build/interface_detect/rosidl_adapter/interface_detect:srv/YoloResult.idl"
+  ],
+  "include_paths": [
+    "sensor_msgs:/opt/ros/jazzy/share/sensor_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

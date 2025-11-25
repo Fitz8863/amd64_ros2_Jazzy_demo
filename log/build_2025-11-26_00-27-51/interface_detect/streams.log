@@ -1,0 +1,186 @@
+[0.009s] Invoking command in '/home/fitz/ros2/service_ws/build/interface_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/fitz/ros2/service_ws/build/interface_detect -- -j16 -l16
+[0.053s] [  2%] Built target interface_detect__rosidl_generator_type_description
+[0.062s] [  2%] Built target ament_cmake_python_copy_interface_detect
+[0.072s] [ 20%] Built target interface_detect__rosidl_generator_c
+[0.072s] [ 22%] Built target interface_detect__cpp
+[0.095s] [ 38%] Built target interface_detect__rosidl_typesupport_cpp
+[0.095s] [ 40%] Built target interface_detect__rosidl_typesupport_c
+[0.096s] [ 50%] Built target interface_detect__rosidl_typesupport_introspection_c
+[0.098s] [ 68%] Built target interface_detect__rosidl_typesupport_introspection_cpp
+[0.098s] [ 68%] Built target interface_detect__rosidl_typesupport_fastrtps_cpp
+[0.099s] [ 77%] Built target interface_detect__rosidl_typesupport_fastrtps_c
+[0.119s] [ 77%] Built target interface_detect
+[0.139s] [ 79%] Built target interface_detect__py
+[0.166s] [ 86%] Built target interface_detect__rosidl_generator_py
+[0.197s] [100%] Built target interface_detect_s__rosidl_typesupport_fastrtps_c
+[0.198s] [100%] Built target interface_detect_s__rosidl_typesupport_introspection_c
+[0.198s] [100%] Built target interface_detect_s__rosidl_typesupport_c
+[0.236s] running egg_info
+[0.250s] writing interface_detect.egg-info/PKG-INFO
+[0.250s] writing dependency_links to interface_detect.egg-info/dependency_links.txt
+[0.251s] writing top-level names to interface_detect.egg-info/top_level.txt
+[0.286s] reading manifest file 'interface_detect.egg-info/SOURCES.txt'
+[0.287s] writing manifest file 'interface_detect.egg-info/SOURCES.txt'
+[0.310s] [100%] Built target ament_cmake_python_build_interface_detect_egg
+[0.321s] Invoked command in '/home/fitz/ros2/service_ws/build/interface_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/fitz/ros2/service_ws/build/interface_detect -- -j16 -l16
+[0.330s] Invoking command in '/home/fitz/ros2/service_ws/build/interface_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/fitz/ros2/service_ws/build/interface_detect
+[0.337s] -- Install configuration: ""
+[0.337s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/ament_index/resource_index/rosidl_interfaces/interface_detect
+[0.337s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/msg/BoundingBox.json
+[0.337s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/srv/YoloResult.json
+[0.337s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/rosidl_generator_c__visibility_control.h
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__struct.h
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__type_support.c
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__description.c
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__functions.c
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__type_support.h
+[0.338s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__functions.h
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/bounding_box.h
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/yolo_result.h
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__description.c
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__functions.h
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__functions.c
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__struct.h
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__type_support.h
+[0.339s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__type_support.c
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/library_path.sh
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/library_path.dsv
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_generator_c.so
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__rosidl_typesupport_fastrtps_c.h
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__rosidl_typesupport_fastrtps_c.h
+[0.340s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_typesupport_fastrtps_c.so
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__rosidl_typesupport_introspection_c.h
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__type_support.c
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__rosidl_typesupport_introspection_c.h
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__type_support.c
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_typesupport_introspection_c.so
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_typesupport_c.so
+[0.341s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__type_support.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__struct.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__builder.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__traits.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/bounding_box.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/yolo_result.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__traits.hpp
+[0.342s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__struct.hpp
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__builder.hpp
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__type_support.hpp
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/dds_fastrtps
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__rosidl_typesupport_fastrtps_cpp.hpp
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__rosidl_typesupport_fastrtps_cpp.hpp
+[0.343s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/dds_fastrtps
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_typesupport_fastrtps_cpp.so
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__type_support.cpp
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/msg/detail/bounding_box__rosidl_typesupport_introspection_cpp.hpp
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__rosidl_typesupport_introspection_cpp.hpp
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/include/interface_detect/interface_detect/srv/detail/yolo_result__type_support.cpp
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_typesupport_introspection_cpp.so
+[0.344s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_typesupport_cpp.so
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/pythonpath.sh
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/pythonpath.dsv
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect-0.0.0-py3.12.egg-info
+[0.345s] -- Installing: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect-0.0.0-py3.12.egg-info/PKG-INFO
+[0.345s] -- Installing: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect-0.0.0-py3.12.egg-info/SOURCES.txt
+[0.345s] -- Installing: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect-0.0.0-py3.12.egg-info/dependency_links.txt
+[0.345s] -- Installing: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect-0.0.0-py3.12.egg-info/top_level.txt
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/msg
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/msg/__init__.py
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/msg/_bounding_box_s.c
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/msg/_bounding_box.py
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/__init__.py
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/srv
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/srv/__init__.py
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/srv/_yolo_result.py
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/srv/_yolo_result_s.c
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/_interface_detect_s.ep.rosidl_typesupport_introspection_c.c
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/_interface_detect_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/interface_detect_s__rosidl_typesupport_fastrtps_c.so
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/_interface_detect_s.ep.rosidl_typesupport_c.c
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/interface_detect_s__rosidl_typesupport_c.so
+[0.345s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/interface_detect_s__rosidl_typesupport_introspection_c.so
+[0.371s] Listing '/home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect'...
+[0.371s] Listing '/home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/msg'...
+[0.371s] Listing '/home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/srv'...
+[0.375s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/interface_detect_s__rosidl_typesupport_fastrtps_c.so
+[0.375s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/interface_detect_s__rosidl_typesupport_introspection_c.so
+[0.376s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/python3.12/site-packages/interface_detect/interface_detect_s__rosidl_typesupport_c.so
+[0.376s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/lib/libinterface_detect__rosidl_generator_py.so
+[0.376s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/msg/BoundingBox.idl
+[0.376s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/srv/YoloResult.idl
+[0.376s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/msg/BoundingBox.msg
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/srv/YoloResult.srv
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/ament_index/resource_index/package_run_dependencies/interface_detect
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/ament_index/resource_index/parent_prefix_path/interface_detect
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/ament_prefix_path.sh
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/ament_prefix_path.dsv
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/path.sh
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/environment/path.dsv
+[0.377s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/local_setup.bash
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/local_setup.sh
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/local_setup.zsh
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/local_setup.dsv
+[0.378s] -- Installing: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/package.dsv
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/ament_index/resource_index/packages/interface_detect
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_generator_cExport.cmake
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_generator_cExport-noconfig.cmake
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_typesupport_fastrtps_cExport.cmake
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_introspection_cExport.cmake
+[0.378s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.379s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_cExport.cmake
+[0.379s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_cExport-noconfig.cmake
+[0.379s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_generator_cppExport.cmake
+[0.379s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.379s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.379s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_introspection_cppExport.cmake
+[0.379s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_cppExport.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detect__rosidl_typesupport_cppExport-noconfig.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_generator_pyExport.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/export_interface_detect__rosidl_generator_pyExport-noconfig.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/rosidl_cmake-extras.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/ament_cmake_export_libraries-extras.cmake
+[0.380s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/ament_cmake_export_targets-extras.cmake
+[0.381s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.381s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.381s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detectConfig.cmake
+[0.381s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/cmake/interface_detectConfig-version.cmake
+[0.381s] -- Up-to-date: /home/fitz/ros2/service_ws/install/interface_detect/share/interface_detect/package.xml
+[0.381s] Invoked command in '/home/fitz/ros2/service_ws/build/interface_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/fitz/ros2/service_ws/build/interface_detect

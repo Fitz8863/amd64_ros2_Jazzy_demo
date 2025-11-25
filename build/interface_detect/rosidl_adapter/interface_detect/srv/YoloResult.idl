@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from interface_detect/srv/YoloResult.srv
+// generated code does not contain a copyright notice
+
+#include "interface_detect/msg/BoundingBox.idl"
+#include "sensor_msgs/msg/Image.idl"
+
+module interface_detect {
+  module srv {
+    struct YoloResult_Request {
+      sensor_msgs::msg::Image image;
+    };
+    struct YoloResult_Response {
+      @verbatim (language="comment", text=
+        "推理时间，单位毫秒")
+      float use_time;
+
+      @verbatim (language="comment", text=
+        "总个数")
+      int32 num;
+
+      @verbatim (language="comment", text=
+        "检测框列表")
+      sequence<interface_detect::msg::BoundingBox> boxes;
+    };
+  };
+};

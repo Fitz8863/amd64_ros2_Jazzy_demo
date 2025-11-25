@@ -1,0 +1,18 @@
+[100%] Built target yolo_detect_client
+-- Install configuration: ""
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/lib/cpp_yolo_detect_client/yolo_detect_client
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/ament_index/resource_index/package_run_dependencies/cpp_yolo_detect_client
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/ament_index/resource_index/parent_prefix_path/cpp_yolo_detect_client
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/ament_prefix_path.sh
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/path.sh
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/path.dsv
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.bash
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.sh
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.zsh
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.dsv
+-- Installing: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/package.dsv
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/ament_index/resource_index/packages/cpp_yolo_detect_client
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/cmake/cpp_yolo_detect_clientConfig.cmake
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/cmake/cpp_yolo_detect_clientConfig-version.cmake
+-- Up-to-date: /home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/package.xml

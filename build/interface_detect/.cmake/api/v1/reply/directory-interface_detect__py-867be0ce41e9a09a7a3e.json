@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "interface_detect__py",
+		"source" : "/home/fitz/ros2/service_ws/build/interface_detect/interface_detect__py"
+	}
+}

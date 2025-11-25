@@ -1,0 +1,16 @@
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/lib/cpp_yolo_detect_client/yolo_detect_client
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/ament_index/resource_index/package_run_dependencies/cpp_yolo_detect_client
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/ament_index/resource_index/parent_prefix_path/cpp_yolo_detect_client
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/ament_prefix_path.sh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/ament_prefix_path.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/path.sh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/environment/path.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.bash
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.sh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.zsh
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/local_setup.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/package.dsv
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/ament_index/resource_index/packages/cpp_yolo_detect_client
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/cmake/cpp_yolo_detect_clientConfig.cmake
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/cmake/cpp_yolo_detect_clientConfig-version.cmake
+/home/fitz/ros2/service_ws/install/cpp_yolo_detect_client/share/cpp_yolo_detect_client/package.xml

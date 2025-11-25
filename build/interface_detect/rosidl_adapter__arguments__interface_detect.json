@@ -1,0 +1,7 @@
+{
+  "package_name": "interface_detect",
+  "non_idl_tuples": [
+    "/home/fitz/ros2/service_ws/src/interface_detect:msg/BoundingBox.msg",
+    "/home/fitz/ros2/service_ws/src/interface_detect:srv/YoloResult.srv"
+  ]
+}

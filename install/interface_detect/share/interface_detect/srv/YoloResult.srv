@@ -1,0 +1,15 @@
+sensor_msgs/Image image
+
+# 这个---横杆表示请求和响应的分界线，比如我上面请求上传的是一个图片的数据，下面是响应的结果
+---
+
+# 推理时间，单位毫秒
+float32 use_time
+
+# 总个数
+int32 num
+
+# 检测框列表
+interface_detect/BoundingBox[] boxes
+
+
